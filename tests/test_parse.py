@@ -62,3 +62,34 @@ def test_a_wrapped_turn_keeps_its_continuation_lines():
 
     assert len(parsed.turns) == 2
     assert parsed.turns[0].text == "I will ship the release by Friday. We review it on Monday."
+
+
+# --- hostile input stays fast (the server accepts up to 200k characters) -----------
+
+import time
+
+import pytest
+
+
+@pytest.mark.parametrize("text", [
+    "ATTENDEES: " + "(" * 200_000,
+    "ATTENDEES: a" + " " * 200_000 + "b",
+    "[10:00]" + " " * 200_000 + "x",
+    "[10:00] " + "a " * 100_000,
+])
+def test_parsing_is_linear_on_hostile_input(text):
+    started = time.perf_counter()
+    parse_transcript(text)
+    assert time.perf_counter() - started < 0.5
+
+
+def test_role_with_nested_parentheses_is_stripped():
+    parsed = parse_transcript("ATTENDEES: Ana Ivanova (Head of Sales (EU))")
+
+    assert parsed.attendees == ["Ana Ivanova"]
+
+
+def test_turn_without_a_colon_is_not_a_turn():
+    parsed = parse_transcript("[10:00] Ana Ivanova said nothing")
+
+    assert parsed.turns == []

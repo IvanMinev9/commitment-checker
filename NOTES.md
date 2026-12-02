@@ -4,7 +4,7 @@
 
 - Must 1–5 done; nice-to-haves done: highlight the quote in the transcript, copy the list
   as a follow-up email, flag an owner who is not on the attendee list.
-- `pytest -q`: 49 tests, no model calls. `python -m eval.run --repeat 3`: **29/29 in 3 of 3 runs**.
+- `pytest -q`: 55 tests, no model calls. `python -m eval.run --repeat 3`: **29/29 in 3 of 3 runs**.
 - Runs on Claude Sonnet 5.5 through Claude Code (`EXTRACTOR=cli`, no API key); the API backend
   (`EXTRACTOR=api`) is written but **not run yet** (no key).
 - One check takes about 9 s (A) to 15 s (B).
