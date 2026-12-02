@@ -1,0 +1,19 @@
+MEETING: Monthly leadership meeting, Lumen Logistics
+DATE: Tuesday 6 October 2026
+ATTENDEES: Elena Marinova (CEO); Georgi Dimitrov (CFO); Anna-Maria Petrova (Head of Sales); Petar Iliev (Head of Operations); Rumen Kolev (Head of Product)
+
+[14:00] Elena Marinova: Pricing first. The SMB (<50 seats) segment is churning at 4.5% a month — that’s the number I can’t live with.
+[14:02] Rumen Kolev: Someone needs to look at the pricing page before the launch.
+[14:02] Elena Marinova: Agreed.
+[14:03] Anna-Maria Petrova: We could maybe try a referral bonus at some point.
+[14:04] Elena Marinova: Next, the hiring plan for the depots. Petar, can you own it?
+[14:04] Petar Iliev: I’ll own the hiring plan — actually, no. Georgi, you take it, you know the budget.
+[14:05] Georgi Dimitrov: Fine, I’ll own the hiring plan. Draft in two weeks, and we review it at the next monthly.
+[14:06] Rumen Kolev: The C++ route optimiser (v2.3+) keeps failing in CI. I’ll get the build green again by Friday.
+[14:07] Elena Marinova: Who checks that?
+[14:07] Rumen Kolev: Petar can check it with me on Monday.
+[14:08] Petar Iliev: I’ll take the onboarding emails for new drivers.
+[14:08] Elena Marinova: By when?
+[14:09] Petar Iliev: The 20th. We review them at the ops meeting on the 27th.
+[14:10] Anna-Maria Petrova: I’ll cut SMB churn to 3% by the end of Q4 — let’s revisit it soon.
+[14:11] Elena Marinova: Good. Let’s close there.

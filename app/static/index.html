@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commitment Checker</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+
+  <header class="page-head">
+    <h1>Commitment Checker</h1>
+    <p class="lede">Paste a meeting transcript. Get every commitment, and what each one is missing:
+      a written result, one owner, a review date.</p>
+  </header>
+
+  <main>
+    <section class="input" aria-labelledby="input-title">
+      <h2 id="input-title" class="visually-hidden">Transcript</h2>
+
+      <div class="samples" role="group" aria-label="Load a sample transcript">
+        <span class="samples-label">Load sample:</span>
+        <span id="sample-buttons"></span>
+      </div>
+
+      <label for="transcript" class="field-label">Meeting transcript</label>
+      <textarea id="transcript" rows="12" spellcheck="false"
+        aria-describedby="transcript-hint"
+        placeholder="MEETING: …&#10;DATE: …&#10;ATTENDEES: Name (Role); Name (Role)&#10;&#10;[09:02] Name: words…"></textarea>
+      <p id="transcript-hint" class="hint">One line per turn: <code>[time] Name: words</code>. Press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> to run.</p>
+
+      <div class="run-row">
+        <button id="run" type="button" class="primary">Run check</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </div>
+      <p id="engine" class="engine"></p>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="summary" hidden>
+      <div class="summary-row">
+        <div>
+          <h2 id="summary" tabindex="-1"></h2>
+          <p id="meeting" class="meeting"></p>
+          <p id="breakdown" class="breakdown"></p>
+        </div>
+        <div class="summary-actions">
+          <button id="copy" type="button">Copy follow-up email</button>
+          <p id="copy-status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="layout">
+        <ol id="cards" class="cards" aria-label="Commitments"></ol>
+        <!-- tabindex: the panel scrolls on wide screens, so it must be reachable to scroll with the keyboard -->
+        <aside class="transcript-view" aria-labelledby="transcript-title" tabindex="0">
+          <h3 id="transcript-title">Transcript</h3>
+          <ol id="turns" class="turns"></ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

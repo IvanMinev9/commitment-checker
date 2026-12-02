@@ -1,0 +1,18 @@
+MEETING: Quarterly planning, Lumen Logistics
+DATE: Monday 12 October 2026
+ATTENDEES: Elena Marinova (CEO); Georgi Dimitrov (CFO); Anna-Maria Petrova (Head of Sales); Rumen Kolev (Head of Product)
+
+[10:00] Elena Marinova: Three things today: the Sofia warehouse lease, the new pricing tiers, and the driver app.
+[10:01] Georgi Dimitrov: On the lease, Georgi and Anna-Maria will negotiate the renewal together. We bring it back at the board call on 2 November.
+[10:02] Anna-Maria Petrova: Fine by me.
+[10:03] Rumen Kolev: For the pricing tiers, I'll publish the three new tiers on the website by 20 October.
+[10:04] Elena Marinova: And we review the uptake next week.
+[10:05] Anna-Maria Petrova: Maria from finance will prepare the discount rules for the tiers. We check them at the sales meeting on Thursday.
+[10:06] Elena Marinova: Driver app. Rumen, can you ship the offline mode by the end of the month?
+[10:07] Rumen Kolev: Yes, I'll ship offline mode by 30 October. Let's look at it at the product review on 4 November.
+[10:08] Georgi Dimitrov: I could also redo the fuel budget, if we want.
+[10:09] Elena Marinova: Maybe later.
+[10:10] Anna-Maria Petrova: I'll run a customer survey on delivery times.
+[10:11] Elena Marinova: Actually, let's not do the survey this quarter. We have the data already.
+[10:12] Anna-Maria Petrova: OK, dropped.
+[10:13] Elena Marinova: We will all review the quarter plan again at the offsite on 15 November.

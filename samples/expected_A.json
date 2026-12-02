@@ -1,0 +1,11 @@
+{
+  "transcript": "A",
+  "meeting_date": "2026-10-01",
+  "commitments": [
+    { "key": "late deliveries", "owner": "Petar Iliev", "review": "on 29 October" },
+    { "key": "cash forecast", "owner": "Georgi Dimitrov", "review": "at the board call on Monday" },
+    { "key": "pilot contracts", "owner": "Anna-Maria Petrova", "review": "here on the 15th" },
+    { "key": "depot hiring", "owner": "Elena Marinova", "review": "on 8 October" }
+  ],
+  "not_commitments": ["CRM"]
+}

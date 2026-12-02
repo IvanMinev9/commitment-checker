@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+eval/runs/
+
+# test material from the company and duplicate inputs (copies live in samples/)
+*.pdf
+/transcript_*.txt
+/expected_*.json

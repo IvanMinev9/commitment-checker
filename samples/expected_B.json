@@ -1,0 +1,12 @@
+{
+  "transcript": "B",
+  "meeting_date": "2026-10-06",
+  "commitments": [
+    { "key": "pricing page", "owner": null, "review": null },
+    { "key": "hiring plan", "owner": "Georgi Dimitrov", "review": "at the next monthly" },
+    { "key": "build green", "owner": "Rumen Kolev", "review": "on Monday" },
+    { "key": "onboarding emails", "owner": "Petar Iliev", "review": "at the ops meeting on the 27th" },
+    { "key": "SMB churn", "owner": "Anna-Maria Petrova", "review": null }
+  ],
+  "not_commitments": ["referral bonus"]
+}
